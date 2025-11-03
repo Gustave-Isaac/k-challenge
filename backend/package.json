@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "FHEVM-based Knowledge Challenge DApp backend (Hardhat + Solidity)",
+  "author": "",
   "license": "MIT",
   "engines": {
     "node": ">=20"
