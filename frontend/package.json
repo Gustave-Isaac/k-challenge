@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "description": "FHEVM-based Knowledge Challenge DApp frontend (Vite + React + ethers)",
-  "author": "",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
