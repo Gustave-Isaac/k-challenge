@@ -7,7 +7,7 @@ import { KnowledgeChallengeAddresses } from "./abi/KnowledgeChallengeAddresses";
 import { FhevmDecryptionSignature } from "./fhevm/FhevmDecryptionSignature";
 import { GenericStringInMemoryStorage } from "./fhevm/GenericStringStorage";
 
-// Styles
+// Component styles
 const styles = {
 	container: {
 		fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
