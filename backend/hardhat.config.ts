@@ -4,6 +4,8 @@ import "hardhat-deploy";
 import "@fhevm/hardhat-plugin";
 import * as dotenv from "dotenv";
 
+// FHEVM plugin configuration
+
 dotenv.config();
 
 const config: HardhatUserConfig = {
