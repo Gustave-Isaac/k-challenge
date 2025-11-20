@@ -1,3 +1,4 @@
+// Relayer SDK loader for FHEVM
 import { SDK_CDN_URL, SDK_LOCAL_URL } from "./constants";
 
 type AnyWindow = Window & {
