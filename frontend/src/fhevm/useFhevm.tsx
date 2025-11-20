@@ -2,6 +2,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Eip1193Provider } from "ethers";
 import { createFhevmInstance, type FhevmInstance, type FhevmRelayerStatusType } from "./internal/fhevm";
 
+// FHEVM React hook for managing encrypted computation instances
+
 export type FhevmGoState = "idle" | "loading" | "ready" | "error";
 
 export function useFhevm(parameters: {
