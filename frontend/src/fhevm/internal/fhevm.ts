@@ -1,3 +1,5 @@
+// FHEVM instance creation and management
+// Updated to support latest FHEVM dependencies
 import { JsonRpcProvider, type Eip1193Provider } from "ethers";
 import { RelayerSDKLoader } from "./RelayerSDKLoader";
 import { publicKeyStorageGet, publicKeyStorageSet } from "./PublicKeyStorage";
